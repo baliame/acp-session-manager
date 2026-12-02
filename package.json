@@ -1,0 +1,16 @@
+{
+	"name": "acp-session-manager",
+	"version": "0.1.0",
+	"type": "module",
+	"license": "MIT",
+	"bin": {"acp-session-manager": "dist/cli.js"},
+	"description": "Standalone ACP session catalog and worker manager",
+	"files": ["dist", "README.md", "LICENSE", "ACP-Apache-2.0.txt"],
+	"engines": {"node": ">=22.19.0"},
+	"scripts": {
+		"build": "tsc -p tsconfig.build.json",
+		"check": "biome check src test && tsc --noEmit"
+	},
+	"dependencies": {"@agentclientprotocol/sdk": "2.4.0", "ws": "8.22.2"},
+	"devDependencies": {"@biomejs/biome": "2.3.5", "@types/node": "22.19.19", "@types/ws": "8.18.1", "typescript": "5.9.3"}
+}
